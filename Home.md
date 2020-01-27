@@ -1,1 +1,1 @@
-Welcome to the IPAddressExtension wiki!
+Welcome to the IPAddressExtension.
